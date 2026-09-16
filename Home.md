@@ -8,6 +8,9 @@ Opsætning af spillerens basis kontrol:
 -	Mulighed for at trække flere kort fra dækket.
 -	Blanding af dækket.
 
+Opsætning af enhedstest strukturen:
+-	Opsætning af enhedstests til at verificere alle nuværende funktionerne. Og så fremtidige funktioner kan testes.
+
 Basisfunktioner for Blackjack spillet:
 -	Dealeren med deres egen hånd.
 -	Udlevering af start hænder.
@@ -15,9 +18,6 @@ Basisfunktioner for Blackjack spillet:
 -	Dealerens tur og AI.
 -	Slutning af en runde og annoncering af en vinder.
 -	En hånd bliver et ”Bust” når den ender på en værdi over 21.
-
-Opsætning af enhedstest strukturen:
--	Opsætning af enhedstests til at verificere alle nuværende funktionerne. Og så fremtidige funktioner kan testes.
 
 Specielreglerne:
 -	Blackjack auto-vinder.
