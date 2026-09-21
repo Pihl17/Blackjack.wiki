@@ -23,7 +23,6 @@ Display cleanup:
 -	Billed-kort vises som bogstavet for dem.
 -	Spilleren får at vide hvad deres nuværrende score før hvert valg.
 -	Spilleren får at vide deres valgmuligheder hver tur
--	Input for at spilleren kan få vist deres valgmuligheder igen.
 
 Chips og Væddemål:
 -	Chips og funktion for at vædde med dem.
