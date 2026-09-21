@@ -19,22 +19,32 @@ Basisfunktioner for Blackjack spillet:
 -	Slutning af en runde og annoncering af en vinder.
 -	En hånd bliver et ”Bust” når den ender på en værdi over 21.
 
-Specielreglerne:
--	Blackjack auto-vinder.
--	Blackjack udgiver flere chips fra væddet.
--	Håndtering for når dealer får blackjack.
--	Dealerens andet kort bliver holdt skjult indtil deres tur begynder.
-
-Spillerens mere avanceret muligheder:
--	”Double down”, ”Surrender”, og ”Split”.
--	Håndtering af når spilleren har flere hænder.
+Display cleanup:
+-	Billed-kort vises som bogstavet for dem.
+-	Spilleren får at vide hvad deres nuværrende score før hvert valg.
+-	Spilleren får at vide deres valgmuligheder hver tur
+-	Input for at spilleren kan få vist deres valgmuligheder igen.
 
 Chips og Væddemål:
 -	Chips og funktion for at vædde med dem.
 -	Start mængde af chips for spilleren.
--	Udveksling af chips for at vinde et væddemål.
+-	Udveksling af chips for at vinde en runde.
 -	Tilbagegive chips for en tie.
+
+Specielreglerne:
+-	Blackjack auto-vinder.
+-	Blackjack udgiver flere chips fra væddet.
+-	Håndtering for når dealer får blackjack.
 -	Insurance bet.
+-	Dealerens andet kort bliver holdt skjult indtil deres tur begynder.
+
+Spillerens mere avanceret muligheder:
+-	”Double down” og ”Surrender”.
+
+Split funktionen:
+-	Spillerens "Split" valg mulighed.
+-	Håndtering af når spilleren har flere hænder.
+-	Nye bets på de nye hænder.
 
 Bonus hvis der er tid: Opsætning af Graphical UI for Spillet:
 -	Opsætning af GUI for spillet, hvor kort hænder og spillerens chips vises.
