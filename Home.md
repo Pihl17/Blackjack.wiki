@@ -30,6 +30,12 @@ Chips og Væddemål:
 -	Udveksling af chips for at vinde en runde.
 -	Tilbagegive chips for en tie.
 
+Dokumentation:
+-	Udarbejde en beskrivelse af projektet.
+-	Beskriv hvordan projektet bygges, testes, og køres.
+-	Beskrivelse af den implementeret softwarearkitektur.
+-	UML-diagrammer.
+
 Specielreglerne:
 -	Blackjack auto-vinder.
 -	Blackjack udgiver flere chips fra væddet.
@@ -48,9 +54,3 @@ Split funktionen:
 Bonus hvis der er tid: Opsætning af Graphical UI for Spillet:
 -	Opsætning af GUI for spillet, hvor kort hænder og spillerens chips vises.
 -	Opsætning af knapper for spillerens aktioner, som også viser hvilke valgmuligheder der kan vælges.
-
-Dokumentation:
--	Udarbejde en beskrivelse af projektet.
--	Beskriv hvordan projektet bygges, testes, og køres.
--	Beskrivelse af den implementeret softwarearkitektur.
--	UML-diagrammer.
